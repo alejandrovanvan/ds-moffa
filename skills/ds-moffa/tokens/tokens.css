@@ -1,0 +1,235 @@
+/* DS - Moffa — generated from tokens.json */
+:root, [data-theme="claro"] {
+  --negro-moffa: #161616; /* Negro oficial de marca (archivos de logo 2026). Logo, texto y fondos oscuros. Reemplaza al negro puro del manual 2020. */
+  --blanco-moffa: #f4f4f4; /* Blanco oficial de marca (archivos de logo 2026). Logo y texto sobre fondos oscuros, fondo claro general. */
+  --gris-tejido: #838688; /* Base del fondo texturado oscuro del manual (se usa con la textura de tejido encima). Texto blanco solo en tamaños de 24px o más (contraste 3.6:1). */
+  --gris-placa: #e8e8e8; /* Fondo de las placas de redes (FAQ), con textura de tejido clara. Medido de las placas existentes. */
+  --gris-guia: #e6e7e6; /* Fondos de grillas de construcción y cajas de especificación (manual). No para texto. */
+  --gris-linea: #bcbebe; /* Filetes y líneas de construcción. Decorativo: no alcanza 3:1 para bordes de controles. */
+  --web-fondo: #171717; /* Fondo del template de Tiendanube, medido en tiendamoffa.com. Prácticamente igual a negro-moffa: tratarlos como el mismo color. */
+  --fondo: var(--blanco-moffa); /* Fondo general de página o pieza. */
+  --superficie: #ffffff; /* Tarjetas y bloques apoyados sobre fondo. Derivado (no está en el manual). */
+  --tinta: var(--negro-moffa); /* Texto principal, logo e íconos sobre fondo, superficie o gris-placa. */
+  --tinta-suave: #4d4d4d; /* Texto secundario, bajadas, metadatos. 4.5:1 o más sobre fondo, superficie y gris-placa. Derivado. */
+  --marca-agua: #c8c8c8; /* Trazo de los titulares en contorno usados como marca de agua (ej. preguntas frecuentes). Solo decorativo, nunca para texto que haya que leer. */
+  --borde: var(--gris-linea); /* Filetes y divisores finos. Decorativo. */
+  --borde-control: #767676; /* Borde de controles (muestras de color, inputs, botón secundario). 3:1 o más sobre fondo. */
+  --invertido-fondo: var(--negro-moffa); /* Fondo de botón principal, pastillas y bloques invertidos. */
+  --invertido-tinta: var(--blanco-moffa); /* Texto sobre invertido-fondo. */
+  --lana-blanco: #ffffff; /* Color de producto Lana Moffa: Blanco. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-gris-claro: #cdcdcd; /* Color de producto Lana Moffa: Gris claro. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-gris-perla: #c5b8a8; /* Color de producto Lana Moffa: Gris perla. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-beige: #bd9571; /* Color de producto Lana Moffa: Beige. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-gris-medio: #58595d; /* Color de producto Lana Moffa: Gris medio. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-amarillo-patito: #fdf7c3; /* Color de producto Lana Moffa: Amarillo patito. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-mostaza: #feb916; /* Color de producto Lana Moffa: Mostaza. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-naranja: #ff992a; /* Color de producto Lana Moffa: Naranja. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-ladrillo: #ff451f; /* Color de producto Lana Moffa: Ladrillo. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-rojo: #ff1a21; /* Color de producto Lana Moffa: Rojo. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-lila: #f0d3e9; /* Color de producto Lana Moffa: Lila. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-rosa-bebe: #ffd3e4; /* Color de producto Lana Moffa: Rosa bebé. Disponible en: Small, Regular, XL. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-violeta: #7d1495; /* Color de producto Lana Moffa: Violeta. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-verde-musgo: #8c9a77; /* Color de producto Lana Moffa: Verde musgo. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-verde-agua: #01c6bd; /* Color de producto Lana Moffa: Verde agua. Disponible en: Small, Regular, XL. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-verde-benetton: #01a08a; /* Color de producto Lana Moffa: Verde Benetton. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-verde-oscuro: #005325; /* Color de producto Lana Moffa: Verde oscuro. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-celeste-bebe: #9ee2f5; /* Color de producto Lana Moffa: Celeste bebé. Disponible en: Small, Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-celeste: #01a7e1; /* Color de producto Lana Moffa: Celeste. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-azul-francia: #1e3593; /* Color de producto Lana Moffa: Azul Francia. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-fucsia-fluo: #fe0074; /* Color de producto Lana Moffa: Fucsia flúo. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-amarillo-fluo: #e1ff01; /* Color de producto Lana Moffa: Amarillo flúo. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-verde-fluo: #01ff01; /* Color de producto Lana Moffa: Verde flúo. Disponible en: Regular. Solo para muestras y referencias de producto, nunca como color de interfaz. */
+  --lana-amarillo: #ffe500; /* Solo como franja del bicolor Amarillo y blanco (Regular). */
+  --lana-dorado: #c9a15e; /* Solo como franja del bicolor Negro y dorado (Regular). Es un hilo metalizado: en pantalla es una aproximación. */
+  --lana-negro: #050505; /* Solo como franja del bicolor Negro y dorado (Regular). */
+}
+[data-theme="oscuro"] {
+  --fondo: var(--negro-moffa);
+  --superficie: #1f1f1f;
+  --tinta: var(--blanco-moffa);
+  --tinta-suave: #b3b3b3;
+  --marca-agua: #3a3a3a;
+  --borde: #3a3a3a;
+  --borde-control: #8a8a8a;
+  --invertido-fondo: var(--blanco-moffa);
+  --invertido-tinta: var(--negro-moffa);
+}
+:root {
+  --espacio-1: 4px; /* Separación mínima: ícono y texto. */
+  --espacio-2: 8px; /* Dentro de etiquetas y muestras. */
+  --espacio-3: 12px; /* Entre muestras de color. */
+  --espacio-4: 16px; /* Padding de botones y tarjetas chicas. */
+  --espacio-5: 24px; /* Entre párrafos en placas. */
+  --espacio-6: 32px; /* Entre bloques. */
+  --espacio-7: 48px; /* Entre secciones. */
+  --espacio-8: 64px; /* Aire grande en banners. */
+  --margen-story: 88px; /* Margen lateral de stories 1080×1920 (medido en las placas FAQ). */
+  --margen-post: 72px; /* Margen lateral de posts 1080×1350 y 1080×1080. */
+  --radio-0: 0px; /* Piezas de marca, cajas, cintas y botones de marca: la marca es recta. */
+  --radio-boton-web: 3px; /* Botones de la tienda (valor del template). */
+  --radio-chico: 6px; /* Cajas de URL o datos dentro de placas. */
+  --radio-foto: 24px; /* Fotos de producto y banners en la web (valor del template). */
+  --radio-pastilla: 999px; /* Pastillas (Envío gratis), destacados circulares y muestras de color. */
+  --trazo-filete: 1px; /* Filetes y divisores. */
+  --trazo-contorno: 1.5px; /* Titulares en contorno (escala 1080px). */
+  --trazo-icono: 2px; /* Íconos de línea a 48px. */
+  --font-display: "Raleway", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, Menlo, monospace;
+  --font-cond: "Roboto Condensed", "Arial Narrow", sans-serif;
+  --font-editorial: "Playfair Display", Georgia, serif;
+  --font-script: "Ink Bandits Script", "Brush Script MT", cursive;
+  --font-scriptsans: "Ink Bandits Sans", Impact, sans-serif;
+  --font-ornamentos: "Ink Bandits Extras", serif;
+  --font-web: "Tenor Sans", "Helvetica Neue", Arial, sans-serif;
+  --text-titular-xl: 800 64px/64px var(--font-display); /* Título principal de pieza o banner. Mayúsculas. */
+  --text-titular-l: 700 40px/44px var(--font-display); /* Títulos de sección, portadas de carrusel. */
+  --text-destacado: 700 24px/30px var(--font-display); /* Frases destacadas dentro de una pieza. */
+  --text-contorno: 700 160px/144px var(--font-display); /* Palabra gigante en contorno (sin relleno, trazo marca-agua o tinta). Ver componente TitularContorno. */
+  --text-pregunta: 500 28px/36px var(--font-mono); /* Pregunta o titular corto en placas. Roboto Mono Medium. */
+  --text-cita: italic 400 22px/30px var(--font-mono); /* Remate o aclaración dentro de una placa. Roboto Mono itálica. */
+  --text-cuerpo: 400 18px/24px var(--font-cond); /* Texto corrido en placas, packaging y web. Roboto Condensed Regular. */
+  --text-cuerpo-chico: 400 14px/20px var(--font-cond); /* Notas, legales, aclaraciones. */
+  --text-etiqueta: 700 12px/16px var(--font-mono); /* Rótulos en mayúsculas espaciadas (como TIENDA sobre el logo). Roboto Mono Bold. */
+  --text-dato: 700 22px/28px var(--font-mono); /* Precios, medidas, cantidades. Roboto Mono Bold. */
+  --text-editorial-titulo: 400 48px/54px var(--font-editorial); /* Titulares de tono editorial o deco en redes. Solo redes y anuncios. */
+  --text-editorial-italica: italic 400 28px/36px var(--font-editorial); /* Bajadas editoriales en itálica, en redes. */
+  --text-firma: 400 48px/52px var(--font-script); /* Firma manuscrita: hashtags y una o dos palabras. Nunca texto corrido. */
+  --text-firma-sans: 400 36px/40px var(--font-scriptsans); /* Versión de palo seco de la firma, en mayúsculas. */
+  --text-web-titular: 400 44px/50px var(--font-web); /* Titulares de la tienda (fuente del template). Solo dentro de Tiendanube y piezas que se insertan en la web. */
+  --text-web-texto: 400 14px/21px var(--font-web); /* Texto de la tienda (fuente del template). */
+}
+.titular-xl {
+  font-family: var(--font-display);
+  font-size: 64px;
+  line-height: 64px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+.titular-l {
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 44px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.destacado {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.contorno {
+  font-family: var(--font-display);
+  font-size: 160px;
+  line-height: 144px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.pregunta {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.cita {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 400;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.cuerpo {
+  font-family: var(--font-cond);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.cuerpo-chico {
+  font-family: var(--font-cond);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.etiqueta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+.dato {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.editorial-titulo {
+  font-family: var(--font-editorial);
+  font-size: 48px;
+  line-height: 54px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.editorial-italica {
+  font-family: var(--font-editorial);
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 400;
+  letter-spacing: 0;
+  font-style: italic;
+}
+.firma {
+  font-family: var(--font-script);
+  font-size: 48px;
+  line-height: 52px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.firma-sans {
+  font-family: var(--font-scriptsans);
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.web-titular {
+  font-family: var(--font-web);
+  font-size: 44px;
+  line-height: 50px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.web-texto {
+  font-family: var(--font-web);
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+@font-face {
+  font-family: "Ink Bandits Script";
+  src: url("../fonts/InkBandits_Script.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ink Bandits Sans";
+  src: url("../fonts/InkBandits_Sans.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ink Bandits Extras";
+  src: url("../fonts/InkBandits_Extras.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
