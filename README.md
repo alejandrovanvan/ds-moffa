@@ -7,6 +7,7 @@ Proyecto personal de Alejandro Van Morlegan. Repo privado: `alejandrovanvan/ds-m
 ## Qué incluye
 
 ```
+.claude-plugin/   plugin.json y marketplace.json
 skills/ds-moffa/
   SKILL.md        reglas esenciales, qué abrir según la tarea y checklist
   references/     guías: logo, color, tipografía, sellos, redes, web, packaging, IA, pendientes
@@ -20,6 +21,7 @@ Componentes: Placa, Destacado, Titular en contorno, Cover, Cinta, Botón, Etique
 
 ## Cómo usarlo
 
+- **Claude como marketplace (recomendado):** Plugins → Agregar → Agregar marketplace → `alejandrovanvan/ds-moffa`, con Sincronizar automáticamente activada. La primera vez pide Conectar GitHub (el repo es privado). Cada cambio que deba llegar sube la versión en `.claude-plugin/plugin.json`.
 - **Claude (chat):** comprimir la carpeta `skills/ds-moffa/` y subirla en Personalización → Skills.
 - **Claude Code:** copiar `skills/ds-moffa/` a `~/.claude/skills/`.
 - **Diseño y desarrollo:** linkear `tokens/tokens.css` y `components/bundle.css`; los `preview.html` abren solos en el navegador (cargan las fuentes de Google desde internet).

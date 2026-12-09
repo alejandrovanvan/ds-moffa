@@ -1,0 +1,13 @@
+{
+  "name": "ds-moffa",
+  "owner": {
+    "name": "Alejandro Van Morlegan"
+  },
+  "plugins": [
+    {
+      "name": "ds-moffa",
+      "source": "./",
+      "description": "DS - Moffa: sistema de diseño de Tienda Moffa."
+    }
+  ]
+}
